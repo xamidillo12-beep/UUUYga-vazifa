@@ -1,0 +1,12 @@
+ism = prompt('Ismingizni kriting')
+familiya = prompt('Familiyangizni kriting')
+yosh = prompt('Yoshingizni kriting')
+fan = prompt('Yoqtirgan faningizni kriting')
+tuman = prompt('Yashaydigan tumaningizni kriting')
+xabar = alert('Malumotlaringizni kiritganingiz uchun tashakkur')
+
+console.log(`Ism: ${ism}`)
+console.log(`Familiya: ${familiya}`)
+console.log(`Yosh: ${yosh}`)
+console.log(`Yoqtirgan fan: ${fan}`)
+console.log(`Yashash manzili: ${tuman}`)
